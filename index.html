@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090714">
+  <title>NEON DRIVE FM — Escape Reality. Enter the Night.</title>
+  <meta name="description" content="24/7 Synthwave, Retrowave, Outrun and Cyberpunk-inspired radio. Escape Reality. Enter the Night.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">NEON<span>DRIVE</span><small>FM</small></a>
+    <nav><a href="#listen">Listen Live</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">24/7 SYNTHWAVE • RETROWAVE • OUTRUN</p>
+      <h1>ESCAPE REALITY.<br><span>ENTER THE NIGHT.</span></h1>
+      <p class="intro">Your soundtrack for midnight drives, neon skylines and endless nights.</p>
+      <a class="primary-link" href="#listen">TUNE IN NOW <span>↘</span></a>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section class="listen panel" id="listen">
+      <div class="section-heading"><p class="eyebrow">LIVE BROADCAST</p><h2>NEON DRIVE FM <span class="live-dot"></span></h2></div>
+      <div class="player">
+        <div class="disc" aria-hidden="true">ND</div>
+        <div class="track-info">
+          <p class="muted">NOW PLAYING</p>
+          <h3 id="song-title">NEON DRIVE FM</h3>
+          <p id="song-artist">Connecting to the night...</p>
+          <div class="player-controls">
+            <button id="play-button" class="play-button" type="button">▶ LISTEN LIVE</button>
+            <span id="player-status" class="muted" aria-live="polite">OFF AIR / CONNECTING</span>
+          </div>
+        </div>
+      </div>
+      <audio id="radio-audio" preload="none"></audio>
+      <p class="fine-print">Live radio stream powered by AzuraCast. Press play to start listening.</p>
+    </section>
+
+    <section class="history panel">
+      <p class="eyebrow">THE LAST TRANSMISSIONS</p>
+      <h2>RECENTLY PLAYED</h2>
+      <ol id="history-list"><li>Track history will appear when connected.</li></ol>
+    </section>
+
+    <section class="about panel" id="about">
+      <p class="eyebrow">ABOUT THE STATION</p>
+      <h2>THE NIGHT NEVER ENDS.</h2>
+      <p>NEON DRIVE FM is your destination for nonstop synthwave, retrowave, outrun, cyberpunk-inspired soundtracks, and electronic music. Lock into the signal and let the music take you beyond the ordinary.</p>
+      <div class="tags"><span>SYNTHWAVE</span><span>RETROWAVE</span><span>OUTRUN</span><span>CYBERPUNK</span></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="brand">NEON<span>DRIVE</span><small>FM</small></div>
+    <p>ESCAPE REALITY. ENTER THE NIGHT.</p>
+    <a id="contact-link" href="mailto:YOUR-EMAIL@example.com">CONTACT THE STATION</a>
+    <small>© <span id="year"></span> NEON DRIVE FM. ALL RIGHTS RESERVED.</small>
+  </footer>
+</body>
+</html>
