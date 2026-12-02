@@ -4,10 +4,10 @@
 
 window.NEON_CONFIG = {
   // Example format only. Copy your actual public stream URL from AzuraCast.
-  streamUrl: "https://mountain-intelligence-ceremony-appearance.trycloudflare.com/radio.mp3"",
+  streamUrl: "https://upon-procedures-dana-monroe.trycloudflare.com/listen/neon_drive_fm/radio.mp3"",
 
   // Example format only. Replace HOST and shortcode with your real values.
-  nowPlayingUrl: "http://localhost/api/nowplaying/2" 
+  nowPlayingUrl: "https://upon-procedures-dana-monroe.trycloudflare.com/api/nowplaying/neon_drive_fm/2" 
     
   // Replace with your station contact email, or leave as an empty string.
   contactEmail: ""
