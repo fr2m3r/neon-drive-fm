@@ -4,7 +4,7 @@
 
 window.NEON_CONFIG = {
   // Example format only. Copy your actual public stream URL from AzuraCast.
-  streamUrl: "https://YOUR-AZURACAST-HOST/listen/neon_drive_fm/radio.mp3",
+  streamUrl: "https://http://localhost/station/1/listen/neon_drive_fm/radio.mp3",
 
   // Example format only. Replace HOST and shortcode with your real values.
   nowPlayingUrl: "https://YOUR-AZURACAST-HOST/api/nowplaying/neon_drive_fm",
